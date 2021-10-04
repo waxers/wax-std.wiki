@@ -1,3 +1,5 @@
+## Sumário
+
 * [Iniciando](https://github.com/waxers/wax-std/wiki/todo)
 * [Gerenciamento de Memória](https://github.com/waxers/wax-std/wiki/todo)
 * * [Rc](https://github.com/waxers/wax-std/wiki/todo)
