@@ -4,6 +4,7 @@
 * [Gerenciamento de Memória](https://github.com/waxers/wax-std/wiki/todo)
 * * [Rc](https://github.com/waxers/wax-std/wiki/todo)
 * * [Box](https://github.com/waxers/wax-std/wiki/todo)
+* * [Any] (https://github.com/waxers/wax-std/wiki/Any)
 * * [Alocadores](https://github.com/waxers/wax-std/wiki/todo)
 * * * [Jemalloc](https://github.com/waxers/wax-std/wiki/todo)
 * * * [Dmalloc](https://github.com/waxers/wax-std/wiki/todo)
